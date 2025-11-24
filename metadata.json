@@ -1,0 +1,5 @@
+{
+  "name": "Uncontrolled Manifold Analysis Visualizer",
+  "description": "An educational application to help students understand Uncontrolled Manifold (UCM) analysis in motor control. It features an interactive 2-segment arm animation to demonstrate how the nervous system can allow for variability in joints that does not affect task performance.",
+  "requestFramePermissions": []
+}
